@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>โครงการ Front-End Template</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <style>
+      .hero-bg {
+        background-color: #3b82f6;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 font-sans">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <a href="#" class="text-2xl font-bold text-gray-800 tracking-wider">
+            <i class="fas fa-code text-blue-500"></i> PROJECT LOGO
+          </a>
+
+          <nav class="hidden md:flex space-x-8 items-center">
+            <a
+              href="#features"
+              class="text-gray-600 hover:text-blue-500 transition duration-300 py-2"
+              >บริการ</a
+            >
+            <a
+              href="#pricing"
+              class="text-gray-600 hover:text-blue-500 transition duration-300 py-2"
+              >เกี่ยวกับเรา</a
+            >
+            <a
+              href="#contact"
+              class="text-gray-600 hover:text-blue-500 transition duration-300 py-2"
+              >ติดต่อ</a
+            >
+            <a
+              href="#"
+              class="px-4 py-2 border border-blue-500 text-blue-500 rounded-lg hover:bg-blue-500 hover:text-white transition duration-300"
+              >เริ่มต้นทันที</a
+            >
+          </nav>
+
+          <div class="md:hidden">
+            <button
+              id="mobile-menu-btn"
+              class="text-gray-500 hover:text-gray-700 focus:outline-none"
+            >
+              <i class="fas fa-bars fa-lg"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden">
+        <a
+          href="#features"
+          class="block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100"
+          >บริการ</a
+        >
+        <a
+          href="#pricing"
+          class="block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100"
+          >เกี่ยวกับเรา</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 px-4 text-sm text-gray-700 hover:bg-gray-100"
+          >ติดต่อ</a
+        >
+        <a
+          href="#"
+          class="block py-2 px-4 text-sm text-blue-500 bg-gray-50 hover:bg-gray-100 border-t border-gray-100"
+          >เริ่มต้นทันที</a
+        >
+      </div>
+    </header>
+
+    <section class="hero-bg text-white pt-20 pb-24 sm:pt-32 sm:pb-40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl sm:text-6xl font-extrabold leading-tight mb-4">
+          ยกระดับเว็บไซต์ของคุณ <br class="hidden sm:inline" />
+          ด้วยดีไซน์ที่ทันสมัยและเรียบง่าย
+        </h1>
+        <p
+          class="text-xl sm:text-2xl font-light mb-8 opacity-90 max-w-3xl mx-auto"
+        >
+          โครงสร้างพื้นฐานที่พร้อมให้คุณเริ่มต้นสร้างสรรค์ผลงานได้อย่างรวดเร็วและมีประสิทธิภาพ
+        </p>
+        <div class="space-x-4">
+          <a
+            href="#features"
+            class="bg-white text-blue-600 font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105 inline-block"
+          >
+            ดูรายละเอียด
+          </a>
+          <a
+            href="#contact"
+            class="text-white border-2 border-white font-semibold py-3 px-8 rounded-lg hover:bg-white hover:text-blue-600 transition duration-300 inline-block"
+          >
+            เริ่มโครงการ
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2
+          class="text-3xl sm:text-4xl font-extrabold text-gray-900 text-center mb-12"
+        >
+          คุณสมบัติเด่นของโครงสร้างนี้
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 text-center border-t-4 border-blue-500"
+          >
+            <div class="text-blue-500 mb-4">
+              <i class="fas fa-mobile-alt fa-3x"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Responsive Design
+            </h3>
+            <p class="text-gray-600">
+              จัดวาง Layout ได้อย่างสมบูรณ์แบบบนทุกอุปกรณ์
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 text-center border-t-4 border-green-500"
+          >
+            <div class="text-green-500 mb-4">
+              <i class="fas fa-bolt fa-3x"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Clean Code Base
+            </h3>
+            <p class="text-gray-600">
+              โครงสร้างโค้ดที่สะอาด อ่านง่าย และง่ายต่อการบำรุงรักษา
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 text-center border-t-4 border-yellow-500"
+          >
+            <div class="text-yellow-500 mb-4">
+              <i class="fas fa-handshake fa-3x"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Modern Framework
+            </h3>
+            <p class="text-gray-600">
+              ใช้ Tailwind CSS เพื่อความรวดเร็วและเป็นมาตรฐานอุตสาหกรรม
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-gray-800 text-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl font-extrabold mb-4">
+          พร้อมสำหรับขั้นตอนต่อไปของคุณแล้ว
+        </h2>
+        <p class="text-xl mb-8 opacity-80">
+          อย่ารอช้าที่จะนำโครงสร้างนี้ไปใช้กับโปรเจกต์ต่อไปของคุณ
+        </p>
+        <a
+          href="#"
+          class="bg-red-500 text-white font-bold py-3 px-8 rounded-lg shadow-xl hover:bg-red-600 transition duration-300 transform hover:scale-105 inline-block"
+        >
+          เริ่มต้นทันที
+        </a>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-sm">
+          &copy; 2025 Template Base. สงวนลิขสิทธิ์
+        </p>
+        <div class="mt-4 space-x-4">
+          <a href="#" class="hover:text-white transition duration-300"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="#" class="hover:text-white transition duration-300"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="#" class="hover:text-white transition duration-300"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        mobileMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            if (!mobileMenu.classList.contains("hidden")) {
+              mobileMenu.classList.add("hidden");
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
